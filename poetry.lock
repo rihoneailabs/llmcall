@@ -2743,14 +2743,14 @@ files = [
 
 [[package]]
 name = "tox"
-version = "4.68.3"
+version = "4.71.1"
 description = "tox is a generic virtualenv management and test command line tool"
 optional = false
 python-versions = ">=3.11"
 groups = ["dev"]
 files = [
-    {file = "tox-4.68.3-py3-none-any.whl", hash = "sha256:24fa1118893967a80b54b6763f82de4c0447b80388eb80520d6f525d4f7518da"},
-    {file = "tox-4.68.3.tar.gz", hash = "sha256:b0fef7470a903aca0d09200676d05b326634ae2c00ee5f116499bfe195fc873c"},
+    {file = "tox-4.71.1-py3-none-any.whl", hash = "sha256:ccbd0364b379f04d1c81fc28946fc6ef4f4753469822cdcd062d36a0f4c0a96f"},
+    {file = "tox-4.71.1.tar.gz", hash = "sha256:edb1f1c35f37ad6a8e67d3ce0cf9c06d176da33bf1b6e1f1751e502b8e2a6d20"},
 ]
 
 [package.dependencies]
