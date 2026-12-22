@@ -25,7 +25,7 @@ classifiers = [
 
 [tool.poetry.dependencies]
 python = ">=3.11, <3.14"
-litellm = "^1.104.0"
+litellm = "^1.109.0"
 pydantic = "^2.12.5"
 pydantic-settings = "^2.14.2"
 tenacity = "^9.1.4"
