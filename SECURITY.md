@@ -4,8 +4,8 @@
 
 | Version | Supported |
 | ------- | --------- |
-| Latest release on [PyPI](https://pypi.org/project/llmcall/) | :white_check_mark: |
-| All older releases | :x: |
+| Latest stable release on [PyPI](https://pypi.org/project/llmcall/) | :white_check_mark: |
+| All other releases | :x: |
 
 ## Reporting a Vulnerability
 
